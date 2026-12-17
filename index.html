@@ -4,17 +4,93 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Personal Website</title>
+    <title>My Personal Portfolio</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f8f5f0;
+            color: #333;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            padding: 25px 8%;
+            background-color: white;
+        }
+
+        nav h2 {
+            margin: 0;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #333;
+            margin-left: 20px;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 120px 20px;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            color: #777;
+        }
+
+        .button {
+            display: inline-block;
+            background-color: #333;
+            color: white;
+            padding: 14px 28px;
+            text-decoration: none;
+            border-radius: 30px;
+            margin-top: 20px;
+        }
+
+        .about {
+            background-color: white;
+            text-align: center;
+            padding: 60px 20px;
+        }
+    </style>
 </head>
+
 <body>
 
-    <h1>Hello, World!</h1>
+    <nav>
+        <h2>My Portfolio</h2>
 
-    <h2>Welcome to My Website</h2>
+        <div>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="mailto:hello@example.com">Contact</a>
+        </div>
+    </nav>
 
-    <p>Hi! My name is Nur Hasanah Binti Mohd Junik.</p>
+    <section class="hero" id="home">
+        <h1>Hello, my name is Nur Hasanah Binti Mohd Junik!</h1>
 
-    <p>This is my first website created using HTML and GitHub Pages.</p>
+        <p>Welcome to my personal portfolio website.</p>
+
+        <a href="#about" class="button">Discover More</a>
+    </section>
+
+    <section class="about" id="about">
+        <h2>About Me</h2>
+
+        <p>
+            Hi! I'm a student who is passionate
+            about learning, creativity and technology.
+        </p>
+    </section>
 
 </body>
 </html>
